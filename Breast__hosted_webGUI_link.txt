@@ -1,0 +1,6 @@
+Name: Eniolaoluwa Dayo-Obatewose
+Matric Number: 23CD034317   
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Joblib
+Live URL: https://titanic-project-opal.vercel.app
+GitHub Repository: https://github.com/GreyHound257/tianicProject.git
